@@ -1,0 +1,49 @@
+# Web framework
+Flask
+Flask-CORS
+Flask-JWT-Extended
+
+# Security
+bcrypt
+
+# Database
+pymongo
+mongoengine
+
+# Data validation and serialization
+pydantic[email]
+marshmallow
+email-validator
+
+# Async tasks
+celery
+redis
+
+# HTTP client
+requests
+httpx
+
+# File handling
+python-multipart
+Pillow
+qiniu
+
+# Utilities
+python-dotenv
+uuid
+datetime
+typing-extensions
+
+# Development tools
+pytest
+pytest-flask
+black
+flake8
+mypy
+
+# LLM SDKs
+zai-sdk
+sniffio
+
+# Deployment
+gunicorn

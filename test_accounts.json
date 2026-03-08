@@ -1,0 +1,28 @@
+{
+  "admin": {
+    "username": "admin",
+    "password": "admin123",
+    "user_id": "519109f353fb46db8e8aa61b8b3e7072",
+    "role": "system-admin",
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI1MTkxMDlmMzUzZmI0NmRiOGU4YWE2MWI4YjNlNzA3MiIsInJvbGUiOiJzeXN0ZW0tYWRtaW4iLCJpYXQiOjE3NjUwMTk3NTUsImV4cCI6MTc2NTczOTc1NSwidHlwZSI6ImFjY2VzcyJ9.Ys3AgTj4uu04LMqDRfpRjrCQBAxRTY7SWdeFzEZh9Ic"
+  },
+  "test_users": [
+    {
+      "username": "testuser1",
+      "password": "test123456",
+      "user_id": "876ae20797fe4733b5f2449388e6973b",
+      "role": "user",
+      "email": "test1@example.com",
+      "nickname": "测试用户1",
+      "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI4NzZhZTIwNzk3ZmU0NzMzYjVmMjQ0OTM4OGU2OTczYiIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY1MDE5NzQ5LCJleHAiOjE3NjU3Mzk3NDksInR5cGUiOiJhY2Nlc3MifQ.rzsOf4c_lcCZ_D9g8a8M6VZWo8WLCttYJZfFL7vXH0o"
+    },
+    {
+      "username": "testuser2",
+      "password": "test123456",
+      "user_id": "58665ded27c54d4fa0a24543e7bf7f73",
+      "role": "user",
+      "email": "test2@example.com",
+      "nickname": "测试用户2"
+    }
+  ]
+}
